@@ -17,7 +17,7 @@
     network: {
       title:'Welcome to the TechVestVentures Network',
       text:['Welcome to the TechVestVentures Network. Since 1987, TechVestVentures has helped ventures succeed through acceleration, venture capital, business models and board advice.',
-            'Today it anchors a family of affiliated sites: Intuality, for Predictive AI. Bryson, for Empowered Water. CognomIQ, for Semantic AI. stemXbank: Save Your Self. And hanscalmeyer.com: Life Saver.',
+            'Today it anchors a family of affiliated sites: Intuality, for Predictive AI. Bryson, for Empowered Water. CognomIQ, for Semantic AI. stemXbank: Save Your Self. And hanscalmeyer.com: Life Saving.',
             'Alongside them sit techvesteconometrics, ultimateplan, IdeaMille and the TVV Daily Risk Alert Digest, with daily risk alerts and graphs. Come and explore the ventures.'],
       audio:'Welcome TVV Network 2026-11-03 v3.0.mp3',
       link:{ href:'ventures.html', label:'Explore the Ventures' } },
