@@ -132,6 +132,17 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--red); outline-offs
 .tile-img img{width:100%; height:100%; object-fit:cover; object-position:top center}
 .tile-cap{position:absolute; left:0; right:0; bottom:0; padding:.55rem .8rem; background:rgba(0,0,0,.78); color:#fff; font-family:var(--sans); font-weight:bold; font-size:.85rem; text-shadow:1px 1px 2px #000; overflow-wrap:anywhere}
 .site-tile .tile-cap::after{content:"\2197"; float:right; margin-left:.5rem; color:#ff8095}
+/* Named venture tiles (home cards 4, 7, 9, 10, 11, 12): replace the faint ↗ with the
+   bare TVV arrow (same asset as the left column / IdeaMille standard, not the boxed
+   tile mark) at the same size, and sit the name tag on the lowest row to the left of
+   the arrow. The gap between tag and arrow equals the arrow's distance from the edge
+   (the .tile-cap padding-right of .8rem). */
+.site-tile-named .tile-cap{display:flex; flex-wrap:wrap; align-items:center}
+.site-tile-named .tile-cap::after{content:none}
+.site-tile-named .tile-name{flex:1 1 auto; min-width:0}
+.site-tile-named .tile-cap-end{display:flex; align-items:center; margin-left:auto; gap:.8rem}
+.site-tile-named .tile-go{display:block; flex:none; height:.84em; width:auto; aspect-ratio:920/642}
+
 
 /* ---------- footer ---------- */
 .foot{background:var(--char)}
