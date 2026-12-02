@@ -142,6 +142,10 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--red); outline-offs
 .site-tile-named .tile-name{flex:1 1 auto; min-width:0}
 .site-tile-named .tile-cap-end{display:flex; align-items:center; margin-left:auto; gap:.8rem}
 .site-tile-named .tile-go{display:block; flex:none; height:.84em; width:auto; aspect-ratio:920/642}
+/* Card 1 (the digest) only shows its arrow once the digest link is live, as the old caption arrow did. */
+html:not(.tvv-digest-live) .digest-tile .tile-go{display:none}
+/* Name and tag stay together on the lowest line (card 9, "Self Saving"). */
+.site-tile-named .tile-cap-end .tag{white-space:nowrap}
 
 
 /* ---------- footer ---------- */
