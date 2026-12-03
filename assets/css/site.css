@@ -146,6 +146,9 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--red); outline-offs
 html:not(.tvv-digest-live) .digest-tile .tile-go{display:none}
 /* Name and tag stay together on the lowest line (card 9, "Self Saving"). */
 .site-tile-named .tile-cap-end .tag{white-space:nowrap}
+/* Home cards 11 and 12: center the long .com domain on its own (upper) caption
+   line. The Mind Saving / Soul Saving tag and TVV arrow stay on the lowest row. */
+.site-tile-named.site-tile-name-center .tile-name{flex:1 1 100%; text-align:center}
 
 
 /* ---------- footer ---------- */
