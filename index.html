@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/cosmos.css">
 <link rel="stylesheet" href="assets/css/welcome.css">
+<link rel="stylesheet" href="assets/css/seven-sages.css">
 <script src="assets/js/lqip.js"></script>
 <script src="assets/js/column-items.js"></script>
 <script src="assets/js/column.js"></script>
@@ -31,16 +32,59 @@
 <div class="stage">
 <header class="masthead">
 <div class="mh-row">
+<a class="mh-eagle" href="#promo" id="eagle-promo-trigger" aria-label="Play the TVV AI Transformation Guide promotional video"><img src="assets/img/eagle/seven-sages-eagle.webp" srcset="assets/img/eagle/seven-sages-eagle-320.webp 320w, assets/img/eagle/seven-sages-eagle.webp 640w" sizes="140px" alt="" width="640" height="589"></a>
 <div class="mh-title"><p class="mh-name"><a href="index.html">TechVestVentures</a></p><p class="mh-tag">Augmentive Acceleration</p></div>
 <div class="mh-banner" data-welcome="network"><h1>Welcome<span class="sr-only"> to TechVestVentures</span></h1></div>
 <a class="mh-logo" href="index.html" aria-label="TechVestVentures home"><img src="assets/img/techvest-arrow-tile.svg" onerror="this.onerror=null;this.src='assets/img/techvest-arrow-tile-468.png'" alt="TechVest" width="117" height="92"></a>
+<a class="mh-subscribe" href="#sages-subscribers" data-route="sages-subscribers">Subscribe</a>
 </div>
 <nav class="tabs" aria-label="Main">
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
 <ul id="site-nav"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="cosmos-galaxy.html">Galaxy</a></li><li><a href="ventures.html">Ventures</a></li><li><a href="re-creation.html">Re-Creation</a></li><li><a href="acceleration.html">Acceleration</a></li><li><a href="business-models.html"><span class="nav-pair">Business<br>Models</span></a></li><li><a href="about.html">About</a></li><li><a href="https://meet.techvestventures.com" target="_blank" rel="noopener">Meet<span class="sr-only"> (opens in new tab)</span></a></li></ul>
 </nav>
 </header>
+
+<header class="ss-header" id="ss-header" hidden>
+  <div class="ss-header-in">
+    <div class="ss-brand-row">
+      <a class="ss-brand-link" href="#sages-round-table" data-route="sages-round-table" aria-label="TVV Seven Sages Round Table">
+        <img class="ss-eagle-mark" src="assets/img/eagle/seven-sages-eagle.webp" alt="TVV Seven Sages Eagle Emblem" width="640" height="589">
+        <span class="ss-brand-text">
+          <span class="ss-brand-name">TVV AI Transformation Guide</span>
+          <span class="ss-brand-sub">from the Seven Sages</span>
+        </span>
+      </a>
+      <div class="ss-header-right">
+        <a class="ss-tvv-back" href="#start" data-route="start">
+          <img class="ss-arrow-mark" src="assets/img/techvest-arrow-tile.svg" alt="TechVest" width="117" height="92">
+          <span>&larr; Back to TVV</span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <nav class="ss-nav" aria-label="Seven Sages navigation">
+    <div class="ss-nav-in">
+      <ul>
+        <li><a href="#sages-round-table" data-route="sages-round-table" data-nav="round-table">Round Table</a></li>
+        <li><a href="#sages-monthly-updates" data-route="sages-monthly-updates" data-nav="monthly-updates">Monthly Updates</a></li>
+        <li><a href="#sages-subscribers" data-route="sages-subscribers" data-nav="subscribers">Subscribers</a></li>
+        <li><a href="#sages-merch" data-route="sages-merch" data-nav="merch">Merch</a></li>
+        <li><a href="#sages-products" data-route="sages-products" data-nav="products">TVV Products</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
 <main id="main" class="panel">
+<div class="tvv-view is-active" id="view-start" data-view="start">
+<div class="eagle-flight" id="eagle-flight">
+<video class="eagle-flight-video ef-wide" muted loop playsinline preload="none" poster="assets/img/eagle/flying-eagle-desktop-poster.jpg" width="2560" height="426" aria-label="A golden eagle flying across a deep navy sky, looping" disablepictureinpicture disableremoteplayback>
+<source data-src="assets/media/eagle/flying-eagle-desktop.mp4" type="video/mp4">
+</video>
+<video class="eagle-flight-video ef-tall" muted loop playsinline preload="none" poster="assets/img/eagle/flying-eagle-mobile-poster.jpg" width="1920" height="550" aria-label="A golden eagle flying across a deep navy sky, looping" disablepictureinpicture disableremoteplayback>
+<source data-src="assets/media/eagle/flying-eagle-mobile.mp4" type="video/mp4">
+</video>
+</div>
 <div class="panel-in">
 <!-- v3: banner band hidden for now (Michael, 30 Oct 2026); may come back. <div class="home-banner"><img src="assets/img/art/footer-banner-2560.webp" alt="Golden building-block cubes and a red arrow in a dark cosmos" width="2560" height="640"></div> -->
 <section class="intro" aria-labelledby="intro-h">
@@ -51,10 +95,722 @@
 <section aria-labelledby="sites-h">
 <h2 id="sites-h">Affiliated Venture Universe</h2>
 
-<ul class="tiles sites"><li><a class="tile site-tile site-tile-named digest-tile" data-digest><span class="tile-img digest-art" role="img" aria-label="TVV Daily Risks and Opportunities: text tile with the red TechVest arrow on black and gold"><span class="dg-in"><span class="dg-arrow-box"><img class="dg-arrow" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="dg-kicker">TechVestVentures</span><span class="dg-title">TVV Daily Risks and Opportunities</span><span class="dg-rule"></span><span class="dg-sub">Daily risk alerts and graphs.</span></span></span><span class="tile-cap"><span class="tile-name">TVV Daily Risks and Opportunities</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="https://techvesteconometrics.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/techvesteconometrics.com-800.webp" srcset="assets/img/sites/techvesteconometrics.com-800.webp 800w, assets/img/sites/techvesteconometrics.com-1600.webp 1600w, assets/img/sites/techvesteconometrics.com-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of techvesteconometrics.com, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">techvesteconometrics.com</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="intuality-assessments-preview/index.html" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/intuality-800.webp" srcset="assets/img/sites/intuality-800.webp 800w, assets/img/sites/intuality-1600.webp 1600w, assets/img/sites/intuality-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Intuality AI Predictive AI: the Intuality page, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">Intuality</span><span class="tile-cap-end"><span class="tag">Predictive AI</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="https://brysonusa.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/brysonusa.com-800.webp" srcset="assets/img/sites/brysonusa.com-800.webp 800w, assets/img/sites/brysonusa.com-1600.webp 1600w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of brysonusa.com, captured 29 October 2026"></span><span class="tile-cap"><span class="tile-name">brysonusa.com</span><span class="tile-cap-end"><span class="tag">Empowered Water</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="ideamille-preview/index.html" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/ideamille.com-archive-800.webp" srcset="assets/img/sites/ideamille.com-archive-800.webp 800w, assets/img/sites/ideamille.com-archive-1600.webp 1600w, assets/img/sites/ideamille.com-archive-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of ideamille.com as archived by the Internet Archive in December 2014"></span><span class="tile-cap"><span class="tile-name">IdeaMille Rising Stars</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><!-- Lumina Mentis tile — position set by Michael 2026-12-29, move freely --><li class="lumina-mentis-item"><div class="tile site-tile site-tile-named lumina-mentis-tile"><span class="tile-img"><img src="assets/img/sites/lumina-mentis-800.webp" srcset="assets/img/sites/lumina-mentis-800.webp 800w, assets/img/sites/lumina-mentis-1600.webp 1600w, assets/img/sites/lumina-mentis-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Lumina Mentis, a coming-soon knowledge explorer: gold, blue, violet and coral constellations connecting Seven Sages, Flood traditions, Enoch and the Watchers, and Phaistos Disk"></span><span class="tile-cap"><span class="tile-name">Lumina Mentis</span><span class="tile-cap-end"><span class="tag">Coming Soon</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span></span></div></li><!-- End Lumina Mentis tile --><li><a class="tile site-tile site-tile-named" href="https://cognomiq.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/cognomiq.com-800.webp" srcset="assets/img/sites/cognomiq.com-800.webp 800w, assets/img/sites/cognomiq.com-1600.webp 1600w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of cognomiq.com, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">CognomIQ.com</span><span class="tile-cap-end"><span class="tag">Semantic AI</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="augmentive-ai-ventures-prototype-v1/index.html" data-no-comet target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/augmentiveaiventures-proto-800.webp" srcset="assets/img/sites/augmentiveaiventures-proto-800.webp 800w, assets/img/sites/augmentiveaiventures-proto-1600.webp 1600w, assets/img/sites/augmentiveaiventures-proto-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Home page of Augmentive AI Ventures: a human hand and a machine hand passing a golden cube marked with a red arrow"></span><span class="tile-cap"><span class="tile-name">Augmentive <span class="ai-red">AI</span> Ventures</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="ultimate-plan-preview/index.html" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/ultimateplan.net-800.webp" srcset="assets/img/sites/ultimateplan.net-800.webp 800w, assets/img/sites/ultimateplan.net-1600.webp 1600w, assets/img/sites/ultimateplan.net-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of ultimateplan.net, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">ultimateplan.net</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="https://stemxbank.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/stemxbank.com-800.webp" srcset="assets/img/sites/stemxbank.com-800.webp 800w, assets/img/sites/stemxbank.com-1600.webp 1600w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of stemXbank.com, captured 29 October 2026"></span><span class="tile-cap"><span class="tile-name">stemXbank.com</span><span class="tile-cap-end"><span class="tag">Self Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named" href="https://hanscalmeyer.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/hanscalmeyer.com-800.webp" srcset="assets/img/sites/hanscalmeyer.com-800.webp 800w, assets/img/sites/hanscalmeyer.com-1600.webp 1600w, assets/img/sites/hanscalmeyer.com-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of hanscalmeyer.com, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">hanscalmeyer.com</span><span class="tile-cap-end"><span class="tag">Life Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named site-tile-name-center" href="https://mind.techvestventures.com/" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/card11/mind-saving-800.webp" srcset="assets/img/card11/mind-saving-800.webp 800w, assets/img/card11/mind-saving-1600.webp 1600w, assets/img/card11/mind-saving-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="The Consciousness Pyramid: three golden blocks for Life, Mind and Soul beneath a faint ghost block, with a crimson ray of light falling on the apex"></span><span class="tile-cap"><span class="tile-name">mind.techvestventures.com</span><span class="tile-cap-end"><span class="tag">Mind Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li><li><a class="tile site-tile site-tile-named site-tile-name-center" href="https://soul.techvestventures.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/card12/soul-saving-800.webp" srcset="assets/img/card12/soul-saving-800.webp 800w, assets/img/card12/soul-saving-1600.webp 1600w, assets/img/card12/soul-saving-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Soul and Consciousness: Faith, Philosophy, and Science at soul.techvestventures.com"></span><span class="tile-cap"><span class="tile-name">soul.techvestventures.com</span><span class="tile-cap-end"><span class="tag">Soul Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li></ul>
+<ul class="tiles sites">
+<!-- Tile 1: TVV Daily Risks and Opportunities -->
+<li><a class="tile site-tile site-tile-named digest-tile" data-digest><span class="tile-img digest-art" role="img" aria-label="TVV Daily Risks and Opportunities: text tile with the red TechVest arrow on black and gold"><span class="dg-in"><span class="dg-arrow-box"><img class="dg-arrow" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="dg-kicker">TechVestVentures</span><span class="dg-title">TVV Daily Risks and Opportunities</span><span class="dg-rule"></span><span class="dg-sub">Daily risk alerts and graphs.</span></span></span><span class="tile-cap"><span class="tile-name">TVV Daily Risks and Opportunities</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 2: techvesteconometrics.com -->
+<li><a class="tile site-tile site-tile-named" href="https://techvesteconometrics.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/techvesteconometrics.com-800.webp" srcset="assets/img/sites/techvesteconometrics.com-800.webp 800w, assets/img/sites/techvesteconometrics.com-1600.webp 1600w, assets/img/sites/techvesteconometrics.com-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of techvesteconometrics.com, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">techvesteconometrics.com</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 3: Intuality -->
+<li><a class="tile site-tile site-tile-named" href="intuality-assessments-preview/index.html" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/intuality-800.webp" srcset="assets/img/sites/intuality-800.webp 800w, assets/img/sites/intuality-1600.webp 1600w, assets/img/sites/intuality-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Intuality AI Predictive AI: the Intuality page, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">Intuality</span><span class="tile-cap-end"><span class="tag">Predictive AI</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 4: brysonusa.com -->
+<li><a class="tile site-tile site-tile-named" href="https://brysonusa.com" target="_blank" rel="noopener"><span class="tile-img"><img src="assets/img/sites/brysonusa.com-800.webp" srcset="assets/img/sites/brysonusa.com-800.webp 800w, assets/img/sites/brysonusa.com-1600.webp 1600w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of brysonusa.com, captured 29 October 2026"></span><span class="tile-cap"><span class="tile-name">brysonusa.com</span><span class="tile-cap-end"><span class="tag">Empowered Water</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 5: TVV AI Transformation Guide (Seven Sages) -->
+<li><a class="tile site-tile site-tile-named digest-tile sages-tile" href="#sages-round-table" data-route="sages-round-table" data-no-comet><span class="tile-img digest-art sages-art" role="img" aria-label="TVV AI Transformation Guide. 2026–2029. Monthly forecasts from the Seven Sages."><span class="dg-in"><span class="dg-arrow-box"><img class="dg-arrow" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="dg-kicker">TechVestVentures</span><span class="dg-title">TVV AI Transformation Guide</span><span class="dg-rule"></span><span class="dg-sub">2026–2029. Monthly forecasts from the Seven Sages.</span></span></span><span class="tile-cap"><span class="tile-name">TVV AI Transformation Guide</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span></span></a></li>
+
+<!-- Tile 6: Lumina Mentis (Coming Soon, no link — position set by Michael 2026-12-29, move freely) -->
+<li class="lumina-mentis-item"><div class="tile site-tile site-tile-named coming-soon-tile lumina-mentis-tile"><span class="tile-img"><img loading="lazy" src="assets/img/sites/lumina-mentis-800.webp" srcset="assets/img/sites/lumina-mentis-800.webp 800w, assets/img/sites/lumina-mentis-1600.webp 1600w, assets/img/sites/lumina-mentis-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Lumina Mentis, a coming-soon knowledge explorer: gold, blue, violet and coral constellations connecting Seven Sages, Flood traditions, Enoch and the Watchers, and Phaistos Disk"></span><span class="tile-cap"><span class="tile-name">Lumina Mentis</span><span class="tile-cap-end"><span class="tag">Coming Soon</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span></span></div></li>
+
+<!-- Tile 7: IdeaMille Rising Stars -->
+<li><a class="tile site-tile site-tile-named" href="ideamille-preview/index.html" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/sites/ideamille.com-archive-800.webp" srcset="assets/img/sites/ideamille.com-archive-800.webp 800w, assets/img/sites/ideamille.com-archive-1600.webp 1600w, assets/img/sites/ideamille.com-archive-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of ideamille.com as archived by the Internet Archive in December 2014"></span><span class="tile-cap"><span class="tile-name">IdeaMille Rising Stars</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 8: CognomIQ.com -->
+<li><a class="tile site-tile site-tile-named" href="https://cognomiq.com" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/sites/cognomiq.com-800.webp" srcset="assets/img/sites/cognomiq.com-800.webp 800w, assets/img/sites/cognomiq.com-1600.webp 1600w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of cognomiq.com, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">CognomIQ.com</span><span class="tile-cap-end"><span class="tag">Semantic AI</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 9: Augmentive AI Ventures -->
+<li><a class="tile site-tile site-tile-named" href="augmentive-ai-ventures-prototype-v1/index.html" data-no-comet target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/sites/augmentiveaiventures-proto-800.webp" srcset="assets/img/sites/augmentiveaiventures-proto-800.webp 800w, assets/img/sites/augmentiveaiventures-proto-1600.webp 1600w, assets/img/sites/augmentiveaiventures-proto-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Home page of Augmentive AI Ventures: a human hand and a machine hand passing a golden cube marked with a red arrow"></span><span class="tile-cap"><span class="tile-name">Augmentive <span class="ai-red">AI</span> Ventures</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 10: ultimateplan.net -->
+<li><a class="tile site-tile site-tile-named" href="ultimate-plan-preview/index.html" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/sites/ultimateplan.net-800.webp" srcset="assets/img/sites/ultimateplan.net-800.webp 800w, assets/img/sites/ultimateplan.net-1600.webp 1600w, assets/img/sites/ultimateplan.net-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of ultimateplan.net, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">ultimateplan.net</span><span class="tile-cap-end"><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 11: stemXbank.com -->
+<li><a class="tile site-tile site-tile-named" href="https://stemxbank.com" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/sites/stemxbank.com-800.webp" srcset="assets/img/sites/stemxbank.com-800.webp 800w, assets/img/sites/stemxbank.com-1600.webp 1600w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of stemXbank.com, captured 29 October 2026"></span><span class="tile-cap"><span class="tile-name">stemXbank.com</span><span class="tile-cap-end"><span class="tag">Self Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 12: hanscalmeyer.com -->
+<li><a class="tile site-tile site-tile-named" href="https://hanscalmeyer.com" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/sites/hanscalmeyer.com-800.webp" srcset="assets/img/sites/hanscalmeyer.com-800.webp 800w, assets/img/sites/hanscalmeyer.com-1600.webp 1600w, assets/img/sites/hanscalmeyer.com-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Front page of hanscalmeyer.com, captured 30 October 2026"></span><span class="tile-cap"><span class="tile-name">hanscalmeyer.com</span><span class="tile-cap-end"><span class="tag">Life Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 13: mind.techvestventures.com -->
+<li><a class="tile site-tile site-tile-named site-tile-name-center" href="https://mind.techvestventures.com/" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/card11/mind-saving-800.webp" srcset="assets/img/card11/mind-saving-800.webp 800w, assets/img/card11/mind-saving-1600.webp 1600w, assets/img/card11/mind-saving-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="The Consciousness Pyramid: three golden blocks for Life, Mind and Soul beneath a faint ghost block, with a crimson ray of light falling on the apex"></span><span class="tile-cap"><span class="tile-name">mind.techvestventures.com</span><span class="tile-cap-end"><span class="tag">Mind Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+
+<!-- Tile 14: The TVV Shop (Coming Soon, no link — move freely) -->
+<li class="shop-tile-item"><div class="tile site-tile site-tile-named coming-soon-tile shop-tile"><span class="tile-img"><img loading="lazy" src="assets/img/sites/tvv-shop-800.webp" srcset="assets/img/sites/tvv-shop-800.webp 800w, assets/img/sites/tvv-shop-1152.webp 1152w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="The TVV Shop, coming soon: a cosmic shop interior with black-and-gold robots among illuminated display cases of golden objects, beneath a starry sky"></span><span class="tile-cap"><span class="tile-name">The TVV Shop</span><span class="tile-cap-end"><span class="tag">Coming Soon</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span></span></div></li>
+
+<!-- Tile 15 (space 16 on 4 columns): soul.techvestventures.com -->
+<li class="soul-tile-item"><a class="tile site-tile site-tile-named site-tile-name-center" href="https://soul.techvestventures.com" target="_blank" rel="noopener"><span class="tile-img"><img loading="lazy" src="assets/img/card12/soul-saving-800.webp" srcset="assets/img/card12/soul-saving-800.webp 800w, assets/img/card12/soul-saving-1600.webp 1600w, assets/img/card12/soul-saving-2400.webp 2400w" sizes="(max-width: 560px) 92vw, (max-width: 1100px) 46vw, 30vw" width="800" height="600" alt="Soul and Consciousness: Faith, Philosophy, and Science at soul.techvestventures.com"></span><span class="tile-cap"><span class="tile-name">soul.techvestventures.com</span><span class="tile-cap-end"><span class="tag">Soul Saving</span><img class="tile-go" src="assets/img/techvest-arrow-bare.svg" alt="" width="920" height="642"></span><span class="sr-only"> (opens in new tab)</span></span></a></li>
+</ul>
 </section>
 </div>
+</div><!-- /view-start -->
+
+<div class="tvv-view" id="view-sages-round-table" data-view="sages-round-table" hidden>
+  <div class="ss-rt-hero">
+    <div class="ss-rt-hero-in">
+      <div class="ss-rt-head">
+        <p class="tg-eyebrow">TechVestVentures · TVV Seven Sages</p>
+        <h2 class="tg-h1">The Seven Sages Round Table</h2>
+        <p class="tg-sub">TVV AI Transformation Guide · from the Seven Sages</p>
+        <p class="ss-rt-intro">Seven specialist lenses, one monthly forecast. Meet the Seven Sages around the Round Table. Each Sage covers one part of the 2026 AI review and the 2027–2029 predictions. At the head of the table sits The Thriver, the ultimate Advisor, who turns the forecast into guidance on jobs, human pursuits and investment themes for the AI transformation years 2027–2029.</p>
+        <p class="ss-rt-meta"><span>Select a Sage to open their page.</span> &middot; <strong>Powered by 258 AI Agents and revised monthly.</strong></p>
+      </div>
+      <div class="ss-rt-stage" aria-label="Interactive Seven Sages Round Table">
+        <img loading="lazy" class="ss-rt-img" src="assets/seven-sages/round-table-1600.webp" srcset="assets/seven-sages/round-table-1600.webp 1600w, assets/seven-sages/round-table-2400.webp 2400w, assets/seven-sages/round-table-3840.webp 3840w" sizes="(max-width: 1100px) 95vw, 76vw" alt="Seven sages seated around a round table in a navy and gold council chamber; The Thriver sits at the head of the table, centered and facing the viewer, with three sages along each side." width="3840" height="2160">
+        <a class="ss-rt-label" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper" style="left:9.2%;top:24%;" aria-label="Open Sage 1, The Scorekeeper"><span class="ss-rt-num">1</span><span class="ss-rt-name">The Scorekeeper</span></a><a class="ss-rt-label" href="#sage-2-sentinel" data-route="sage-2-sentinel" style="left:20.5%;top:25%;" aria-label="Open Sage 2, The Sentinel"><span class="ss-rt-num">2</span><span class="ss-rt-name">The Sentinel</span></a><a class="ss-rt-label" href="#sage-3-chronicler" data-route="sage-3-chronicler" style="left:34.5%;top:22%;" aria-label="Open Sage 3, The Chronicler"><span class="ss-rt-num">3</span><span class="ss-rt-name">The Chronicler</span></a><a class="ss-rt-label is-focal" href="#sage-7-thriver" data-route="sage-7-thriver" style="left:50%;top:17%;" aria-label="Open Sage 7, The Thriver, Ultimate Advisor"><span class="ss-rt-tag">7 &middot; Ultimate Advisor</span><span class="ss-rt-name">The Thriver</span></a><a class="ss-rt-label" href="#sage-4-pathfinder" data-route="sage-4-pathfinder" style="left:65.5%;top:24%;" aria-label="Open Sage 4, The Pathfinder"><span class="ss-rt-num">4</span><span class="ss-rt-name">The Pathfinder</span></a><a class="ss-rt-label" href="#sage-5-challenger" data-route="sage-5-challenger" style="left:80.5%;top:22%;" aria-label="Open Sage 5, The Challenger"><span class="ss-rt-num">5</span><span class="ss-rt-name">The Challenger</span></a><a class="ss-rt-label" href="#sage-6-steward" data-route="sage-6-steward" style="left:90.8%;top:25%;" aria-label="Open Sage 6, The Steward"><span class="ss-rt-num">6</span><span class="ss-rt-name">The Steward</span></a>
+      </div>
+      <div class="ss-rt-mobile-list" aria-label="Select a Sage">
+        <p class="ss-rt-mobile-hint">Select a Sage to open their page.</p>
+        <a class="ss-phone-sage is-focal" href="#sage-7-thriver" data-route="sage-7-thriver"><span class="ss-ps-badge">7 &middot; Ultimate Advisor</span><span class="ss-ps-name">The Thriver</span><span class="ss-ps-role">Advisor on Investment Strategies for the AI Transformation Years 2027–2029: A Jobs and Unemployment, B Most Attractive Human Pursuits, C Most Attractive Investment Opportunities.</span></a><a class="ss-phone-sage" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper"><span class="ss-ps-badge">Sage 1</span><span class="ss-ps-name">The Scorekeeper</span><span class="ss-ps-role">Executive Summary &amp; Player Rankings: end-2026 actuals and the end-2027 projection, re-predicted monthly.</span></a><a class="ss-phone-sage" href="#sage-2-sentinel" data-route="sage-2-sentinel"><span class="ss-ps-badge">Sage 2</span><span class="ss-ps-name">The Sentinel</span><span class="ss-ps-role">Demand vs. Supply &amp; Liquidity: 2026 actuals, single-year focus charts for 2027, 2028 and 2029, the volatility decoder, and probabilities and sudden gaps.</span></a><a class="ss-phone-sage" href="#sage-3-chronicler" data-route="sage-3-chronicler"><span class="ss-ps-badge">Sage 3</span><span class="ss-ps-name">The Chronicler</span><span class="ss-ps-role">2026 Year in Review, plus the 2027, 2028 and 2029 Years in Preview.</span></a><a class="ss-phone-sage" href="#sage-4-pathfinder" data-route="sage-4-pathfinder"><span class="ss-ps-badge">Sage 4</span><span class="ss-ps-name">The Pathfinder</span><span class="ss-ps-role">Release Timelines: frontier closed vs. open source, why front-runners are predicted, ground rules, and departures, branching and alternatives for 2027–2029.</span></a><a class="ss-phone-sage" href="#sage-5-challenger" data-route="sage-5-challenger"><span class="ss-ps-badge">Sage 5</span><span class="ss-ps-name">The Challenger</span><span class="ss-ps-role">The Elon Come-From-Behind Bet and alternative paths for 2027–2029 from X, competitors and newcomers.</span></a><a class="ss-phone-sage" href="#sage-6-steward" data-route="sage-6-steward"><span class="ss-ps-badge">Sage 6</span><span class="ss-ps-name">The Steward</span><span class="ss-ps-role">Predictions for 2027 Economies: A Main AI Economies, B Major Global Economies (GDP), C Select Investable Micro-Economies.</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel-in ss-body">
+    <section class="ss-sec ss-advisor-feature" id="round-table-strategies" aria-labelledby="rt-adv-h">
+      <div class="ss-adv-head">
+        <p class="ss-adv-pill">7th Sage &middot; Head of the Round Table &middot; Ultimate Advisor</p>
+        <h2 id="rt-adv-h">The Thriver · Advisor&#x27;s Investment Strategies for the AI Transformation Years 2027–2029</h2>
+        <p class="tg-badge tg-badge-model">Research perspectives (Model Estimate) — not personalized advice</p>
+        <p class="ss-adv-intro">Thriving in 2027–2029 means pairing human judgment with AI leverage (52% augmentation today), building in high-trust physical and creative pursuits, and focusing research on the real physical bottlenecks—power, grid hardware, memory, and contracted cash flows.</p>
+      </div>
+      <div class="ss-kf-grid"><div class="ss-kf"><p class="ss-kf-val">+89M</p><p class="ss-kf-lbl">WEF net new jobs (217M created vs. 128M lost, to 2032)</p></div><div class="ss-kf"><p class="ss-kf-val">52% vs 45%</p><p class="ss-kf-lbl">Augmentation vs. automation (Anthropic Economic Index)</p></div><div class="ss-kf"><p class="ss-kf-val">576K / mo</p><p class="ss-kf-lbl">Record US new business applications (July 2026)</p></div><div class="ss-kf"><p class="ss-kf-val">Credit Era</p><p class="ss-kf-lbl">GSAM 2027 theme: &#x27;Own the Bottleneck&#x27;</p></div></div>
+      <div class="ss-disclaimer-top" role="note">
+        <strong>Research Notice:</strong> The themes below summarize public institutional research for educational discussion only. They are not personalized financial advice, recommendations, or guaranteed returns. Consult a qualified fiduciary before allocating capital.
+      </div>
+      <div class="ss-themes-grid"><article class="ss-theme-card"><h3>1. Physical grid and power bottlenecks</h3><p class="ss-th-thesis"><strong>Thesis:</strong> GSAM&#x27;s 2027 outlook: &#x27;own the bottleneck and lend to the contract.&#x27; Transformers, switchgear, optical networking, behind-the-meter turbines and fuel cells (Morgan Stanley).</p><p class="ss-th-risk"><strong>Key Risk:</strong> Equipment supply surge or hyperscaler capex pause.</p></article><article class="ss-theme-card"><h3>2. Memory (HBM) and packaging</h3><p class="ss-th-thesis"><strong>Thesis:</strong> 2027 HBM sold out, with blended prices +121% YoY (TrendForce); CoWoS tight through 2028.</p><p class="ss-th-risk"><strong>Key Risk:</strong> Inference-efficiency leap or HBM oversupply.</p></article><article class="ss-theme-card"><h3>3. Contracted cash flows vs. leveraged credit</h3><p class="ss-th-thesis"><strong>Thesis:</strong> Favor cash-rich operators and contracted infrastructure over unhedged neoclouds and gated private-credit funds into October–December 2027, when middle-market private-credit maturities rise to $107B (CNBC / KBRA).</p><p class="ss-th-risk"><strong>Key Risk:</strong> Emergency central-bank liquidity compresses spreads.</p></article><article class="ss-theme-card"><h3>4. Sovereign and vertical enterprise AI</h3><p class="ss-th-thesis"><strong>Thesis:</strong> Enterprise agent software with verified ROI, plus sovereign compute hubs (UAE, Japan, EU, India) (AI Capex Tracker).</p><p class="ss-th-risk"><strong>Key Risk:</strong> EU AI Act compliance friction or open-weight commoditization.</p></article></div>
+      <div class="ss-adv-summary">
+        <p><strong>Core Summary:</strong> Own physical shortages (grid transformers, behind-the-meter power, HBM/packaging, optical networking) and keep dry powder for Q4 &#x27;27 credit dislocations.</p>
+        <div class="tg-cta-row">
+          <a class="tg-btn tg-btn-primary" href="#sage-7-thriver" data-route="sage-7-thriver">Open The Thriver&rsquo;s Full Advisor Page &rarr;</a>
+          <a class="tg-btn tg-btn-gold" href="#sages-monthly-updates" data-route="sages-monthly-updates">December 2026 Monthly Update</a>
+          <button type="button" class="tg-btn ss-btn-navy" data-open-promo="service">&#9654; Watch Service Promo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="ss-sec" aria-labelledby="rt-warn-h">
+      <h2 id="rt-warn-h">December 2026 Flagship Warnings (2027&ndash;2029)</h2>
+      <div class="tg-cards tg-cards-3"><article class="tg-card tg-card-warn"><p class="tg-badge tg-badge-model">TVV Model Estimate</p><h3>Two Acute Collision Windows</h3><p>The Four-Pillar Demand vs. Supply model flags October–December 2027 (Base peak 1.277x; $1T+ post-debt-ceiling T-bill surge + $107B private-credit wall) and June–December 2029 (Base peak 1.263x; PJM 16,313 MW power deficit colliding with corporate and 18x neocloud debt rolls). (Model Estimate)</p></article><article class="tg-card "><p class="tg-badge tg-badge-actual">Verified Actual &middot; Dec 24, 2026</p><h3>Thin Liquidity Cushion</h3><p>With Fed ON RRP depleted to $0.85B (December 24, 2026) and eroded trust in crypto/money-substitutes removing a once-hoped parallel shock absorber, traditional Sovereign and Fed channels carry the entire squeeze.</p></article><article class="tg-card "><p class="tg-badge tg-badge-model">Model Discipline</p><h3>Conditional Monthly Re-Prediction</h3><p>All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p></article></div>
+    </section>
+
+    <section class="ss-sec" aria-labelledby="rt-roster-h">
+      <h2 id="rt-roster-h">Meet All Seven Sages</h2>
+      <div class="ss-roster-grid"><a class="ss-roster-card" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper"><span class="tg-sage-num">01</span><h3>The Scorekeeper</h3><p class="ss-rc-persona">The scoreboard keeper: crisp and objective, cutting through hype with audited run-rates and user numbers.</p><p class="ss-rc-role">Executive Summary &amp; Player Rankings: end-2026 actuals and the end-2027 projection, re-predicted monthly.</p><span class="ss-rc-go">Open The Scorekeeper &rarr;</span></a><a class="ss-roster-card" href="#sage-2-sentinel" data-route="sage-2-sentinel"><span class="tg-sage-num">02</span><h3>The Sentinel</h3><p class="ss-rc-persona">The calm early-warning watchman, who separates verified anchors from model estimates.</p><p class="ss-rc-role">Demand vs. Supply &amp; Liquidity: 2026 actuals, single-year focus charts for 2027, 2028 and 2029, the volatility decoder, and probabilities and sudden gaps.</p><span class="ss-rc-go">Open The Sentinel &rarr;</span></a><a class="ss-roster-card" href="#sage-3-chronicler" data-route="sage-3-chronicler"><span class="tg-sage-num">03</span><h3>The Chronicler</h3><p class="ss-rc-persona">The reflective historian, connecting what happened in 2026 to the arcs unfolding through 2029.</p><p class="ss-rc-role">2026 Year in Review, plus the 2027, 2028 and 2029 Years in Preview.</p><span class="ss-rc-go">Open The Chronicler &rarr;</span></a><a class="ss-roster-card" href="#sage-4-pathfinder" data-route="sage-4-pathfinder"><span class="tg-sage-num">04</span><h3>The Pathfinder</h3><p class="ss-rc-persona">The forward-scouting cartographer of release timelines and branching paths.</p><p class="ss-rc-role">Release Timelines: frontier closed vs. open source, why front-runners are predicted, ground rules, and departures, branching and alternatives for 2027–2029.</p><span class="ss-rc-go">Open The Pathfinder &rarr;</span></a><a class="ss-roster-card" href="#sage-5-challenger" data-route="sage-5-challenger"><span class="tg-sage-num">05</span><h3>The Challenger</h3><p class="ss-rc-persona">The bold, contrarian strategist who stress-tests the consensus and spotlights dark-horse paths.</p><p class="ss-rc-role">The Elon Come-From-Behind Bet and alternative paths for 2027–2029 from X, competitors and newcomers.</p><span class="ss-rc-go">Open The Challenger &rarr;</span></a><a class="ss-roster-card" href="#sage-6-steward" data-route="sage-6-steward"><span class="tg-sage-num">06</span><h3>The Steward</h3><p class="ss-rc-persona">The measured, macro-grounded custodian of capital flows and economies.</p><p class="ss-rc-role">Predictions for 2027 Economies: A Main AI Economies, B Major Global Economies (GDP), C Select Investable Micro-Economies.</p><span class="ss-rc-go">Open The Steward &rarr;</span></a><a class="ss-roster-card is-focal" href="#sage-7-thriver" data-route="sage-7-thriver"><span class="tg-sage-num">07 &middot; Ultimate Advisor</span><h3>The Thriver</h3><p class="ss-rc-persona">The ultimate Advisor at the head of the Round Table: optimistic, practical and human-centered.</p><p class="ss-rc-role">Advisor on Investment Strategies for the AI Transformation Years 2027–2029: A Jobs and Unemployment, B Most Attractive Human Pursuits, C Most Attractive Investment Opportunities.</p><span class="ss-rc-go">Open The Thriver &rarr;</span></a></div>
+    </section>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-1-scorekeeper" data-view="sage-1-scorekeeper" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 01 of 07 &middot; Seven Sages Round Table</p>
+      <h2 class="tg-h1">The Scorekeeper</h2>
+      <p class="tg-sub">The scoreboard keeper: crisp and objective, cutting through hype with audited run-rates and user numbers.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper" aria-current="page">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="sg-1-ov">
+          <h2 id="sg-1-ov">December 2026 Edition Briefing</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <p class="tg-badge tg-badge-actual">Focus &amp; Mandate</p>
+              <h3>The Scorekeeper</h3>
+              <p>Executive Summary &amp; Player Rankings: end-2026 actuals and the end-2027 projection, re-predicted monthly.</p>
+            </article>
+            <article class="tg-card tg-card-featured">
+              <p class="tg-badge tg-badge-model">Edition Highlight</p>
+              <p>In 2026, AI crossed from novelty into industrial scale. Anthropic took the enterprise revenue crown at an $81.0B gross run-rate, OpenAI held consumer scale with 1.30B monthly users, and Chinese open-weight labs captured 65.8% of top-100 Hugging Face downloads. The end-2027 ranking is re-predicted every month.</p>
+            </article>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Monthly Extensions</a>
+            <a class="tg-btn tg-btn-gold" href="#sage-7-thriver" data-route="sage-7-thriver">See The Thriver&rsquo;s 2027&ndash;2029 Strategies &rarr;</a>
+          </div>
+        </section>
+        
+            <section class="ss-sec" aria-labelledby="sg-1-ch">
+              <h2 id="sg-1-ch">The Scorekeeper: End-2027 Projected AI Revenue Run-Rate vs. End-2026 Actuals (TVV Est.)</h2>
+              <figure class="tg-figure">
+                <img loading="lazy" src="assets/seven-sages/chart-scorekeeper.webp" data-native="2580" alt="The Scorekeeper: End-2027 Projected AI Revenue Run-Rate vs. End-2026 Actuals (TVV Est.)" width="2580" height="1320">
+                <figcaption>Source: TVV AI Transformation Guide (Dec 27, 2026). End-2027 figures and bear–bull ranges are conditional TVV Model Estimates, updated monthly.</figcaption>
+              </figure>
+            </section>
+            
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-7-thriver" data-route="sage-7-thriver">&larr; 07 The Thriver</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-2-sentinel" data-view="sage-2-sentinel" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 02 of 07 &middot; Seven Sages Round Table</p>
+      <h2 class="tg-h1">The Sentinel</h2>
+      <p class="tg-sub">The calm early-warning watchman, who separates verified anchors from model estimates.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel" aria-current="page">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="sg-2-ov">
+          <h2 id="sg-2-ov">December 2026 Edition Briefing</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <p class="tg-badge tg-badge-actual">Focus &amp; Mandate</p>
+              <h3>The Sentinel</h3>
+              <p>Demand vs. Supply &amp; Liquidity: 2026 actuals, single-year focus charts for 2027, 2028 and 2029, the volatility decoder, and probabilities and sudden gaps.</p>
+            </article>
+            <article class="tg-card tg-card-featured">
+              <p class="tg-badge tg-badge-model">Edition Highlight</p>
+              <p>Global liquidity will not run out on a single day. Instead, sovereign debt walls, private credit, AI capex, power shortages and regulatory cliffs collide in two acute windows: October–December 2027 and June–December 2029 (Model Estimate).</p>
+            </article>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Monthly Extensions</a>
+            <a class="tg-btn tg-btn-gold" href="#sage-7-thriver" data-route="sage-7-thriver">See The Thriver&rsquo;s 2027&ndash;2029 Strategies &rarr;</a>
+          </div>
+        </section>
+        
+            <section class="ss-sec" aria-labelledby="sg-2-ch">
+              <h2 id="sg-2-ch">The Sentinel: 2027–2029 Four-Pillar Composite Stress, Two Major Collision Windows</h2>
+              <figure class="tg-figure">
+                <img loading="lazy" src="assets/seven-sages/chart-sentinel-main.webp" data-native="2760" alt="The Sentinel: 2027–2029 Four-Pillar Composite Stress, Two Major Collision Windows" width="2760" height="1290">
+                <figcaption>Source: TVV AI Transformation Guide (Dec 27, 2026). Base (Median) Four-Pillar Composite Stress with P10–P90 conditional model range.</figcaption>
+              </figure>
+            </section>
+            
+            <section class="ss-sec" aria-labelledby="sg-2-yr">
+              <h2 id="sg-2-yr">Single-Year Focus Charts (2026&ndash;2029)</h2>
+              <p class="ss-prose">2026 verified actuals and 2027&ndash;2029 single-year conditional TVV Model Estimate focus views.</p>
+              <div class="ss-chart-grid-2">
+                <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-1.webp" data-native="2760" alt="The Sentinel: 2026 Single-Year Focus" width="2760" height="1425"><figcaption>2026 Single-Year Focus (Verified Actuals)</figcaption></figure>
+                <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-2.webp" data-native="2760" alt="The Sentinel: 2027 Single-Year Focus" width="2760" height="1425"><figcaption>2027 Single-Year Focus (TVV Model Estimate)</figcaption></figure>
+                <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-3.webp" data-native="2760" alt="The Sentinel: 2028 Single-Year Focus" width="2760" height="1425"><figcaption>2028 Single-Year Focus (TVV Model Estimate)</figcaption></figure>
+                <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-4.webp" data-native="2760" alt="The Sentinel: 2029 Single-Year Focus" width="2760" height="1425"><figcaption>2029 Single-Year Focus (TVV Model Estimate)</figcaption></figure>
+              </div>
+            </section>
+            
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">&larr; 01 The Scorekeeper</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-3-chronicler" data-view="sage-3-chronicler" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 03 of 07 &middot; Seven Sages Round Table</p>
+      <h2 class="tg-h1">The Chronicler</h2>
+      <p class="tg-sub">The reflective historian, connecting what happened in 2026 to the arcs unfolding through 2029.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler" aria-current="page">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="sg-3-ov">
+          <h2 id="sg-3-ov">December 2026 Edition Briefing</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <p class="tg-badge tg-badge-actual">Focus &amp; Mandate</p>
+              <h3>The Chronicler</h3>
+              <p>2026 Year in Review, plus the 2027, 2028 and 2029 Years in Preview.</p>
+            </article>
+            <article class="tg-card tg-card-featured">
+              <p class="tg-badge tg-badge-model">Edition Highlight</p>
+              <p>2026 was the year autonomous coding and research agents achieved a roughly 195x work-capacity compression, shrinking March 2026&#x27;s entire monthly agent output from 31 days to 3.8 hours by October. Chinese open-weight models became the global developer default.</p>
+            </article>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Monthly Extensions</a>
+            <a class="tg-btn tg-btn-gold" href="#sage-7-thriver" data-route="sage-7-thriver">See The Thriver&rsquo;s 2027&ndash;2029 Strategies &rarr;</a>
+          </div>
+        </section>
+        
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-2-sentinel" data-route="sage-2-sentinel">&larr; 02 The Sentinel</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-4-pathfinder" data-view="sage-4-pathfinder" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 04 of 07 &middot; Seven Sages Round Table</p>
+      <h2 class="tg-h1">The Pathfinder</h2>
+      <p class="tg-sub">The forward-scouting cartographer of release timelines and branching paths.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder" aria-current="page">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="sg-4-ov">
+          <h2 id="sg-4-ov">December 2026 Edition Briefing</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <p class="tg-badge tg-badge-actual">Focus &amp; Mandate</p>
+              <h3>The Pathfinder</h3>
+              <p>Release Timelines: frontier closed vs. open source, why front-runners are predicted, ground rules, and departures, branching and alternatives for 2027–2029.</p>
+            </article>
+            <article class="tg-card tg-card-featured">
+              <p class="tg-badge tg-badge-model">Edition Highlight</p>
+              <p>2027 shifts the frontier from single-turn reasoning to persistent multi-day agents, looped architectures and new inference economics, while safety pacing and power grids become live release-calendar variables. The 2027 release cadence is a set of educated estimates, updated monthly.</p>
+            </article>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Monthly Extensions</a>
+            <a class="tg-btn tg-btn-gold" href="#sage-7-thriver" data-route="sage-7-thriver">See The Thriver&rsquo;s 2027&ndash;2029 Strategies &rarr;</a>
+          </div>
+        </section>
+        
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-3-chronicler" data-route="sage-3-chronicler">&larr; 03 The Chronicler</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-5-challenger" data-view="sage-5-challenger" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 05 of 07 &middot; Seven Sages Round Table</p>
+      <h2 class="tg-h1">The Challenger</h2>
+      <p class="tg-sub">The bold, contrarian strategist who stress-tests the consensus and spotlights dark-horse paths.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger" aria-current="page">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="sg-5-ov">
+          <h2 id="sg-5-ov">December 2026 Edition Briefing</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <p class="tg-badge tg-badge-actual">Focus &amp; Mandate</p>
+              <h3>The Challenger</h3>
+              <p>The Elon Come-From-Behind Bet and alternative paths for 2027–2029 from X, competitors and newcomers.</p>
+            </article>
+            <article class="tg-card tg-card-featured">
+              <p class="tg-badge tg-badge-model">Edition Highlight</p>
+              <p>SpaceXSI / xAI is frontier AI&#x27;s highest-variance wildcard: trailing in pure LLM share, with Grok 4.8 still in reinforcement learning as of December 27, 2026, yet claiming a 20-day 3.6T looped training stack. That sets up a make-or-break January 31, 2027 checkpoint. Beyond Musk, neo-labs, physical-AI world models and China&#x27;s chip pivot offer alternative routes.</p>
+            </article>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Monthly Extensions</a>
+            <a class="tg-btn tg-btn-gold" href="#sage-7-thriver" data-route="sage-7-thriver">See The Thriver&rsquo;s 2027&ndash;2029 Strategies &rarr;</a>
+          </div>
+        </section>
+        
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">&larr; 04 The Pathfinder</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-6-steward" data-view="sage-6-steward" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 06 of 07 &middot; Seven Sages Round Table</p>
+      <h2 class="tg-h1">The Steward</h2>
+      <p class="tg-sub">The measured, macro-grounded custodian of capital flows and economies.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward" aria-current="page">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="sg-6-ov">
+          <h2 id="sg-6-ov">December 2026 Edition Briefing</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <p class="tg-badge tg-badge-actual">Focus &amp; Mandate</p>
+              <h3>The Steward</h3>
+              <p>Predictions for 2027 Economies: A Main AI Economies, B Major Global Economies (GDP), C Select Investable Micro-Economies.</p>
+            </article>
+            <article class="tg-card tg-card-featured">
+              <p class="tg-badge tg-badge-model">Edition Highlight</p>
+              <p>Global 2027 GDP holds resilient at a 3.2%–3.3% consensus, powered by about $1.7T in US AI hyperscaler spending and 7% Indian growth. Yet energy, grid permits and debt-funded capex create sharp winners and losers across micro-economies, and five US grid markets capture 85.4% of new data-center capacity through 2036.</p>
+            </article>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Monthly Extensions</a>
+            <a class="tg-btn tg-btn-gold" href="#sage-7-thriver" data-route="sage-7-thriver">See The Thriver&rsquo;s 2027&ndash;2029 Strategies &rarr;</a>
+          </div>
+        </section>
+        
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-5-challenger" data-route="sage-5-challenger">&larr; 05 The Challenger</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-7-thriver" data-route="sage-7-thriver">07 The Thriver &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sage-7-thriver" data-view="sage-7-thriver" hidden>
+  <div class="tg-band ss-band-thriver">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Sage 07 of 07 &middot; Ultimate Advisor at the Head of the Round Table</p>
+      <h2 class="tg-h1">The Thriver</h2>
+      <p class="tg-sub">The ultimate Advisor at the head of the Round Table: optimistic, practical and human-centered.</p>
+      <p class="ss-band-meta">Powered by 258 AI Agents and revised monthly.</p>
+    </div>
+  </div>
+  <div class="panel-in ss-body">
+    <nav class="ss-sage-switcher" aria-label="Switch Sage"><a class="ss-sw-back" href="#sages-round-table" data-route="sages-round-table">&larr; Round Table</a><a class="ss-sw-link" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper</a><a class="ss-sw-link" href="#sage-2-sentinel" data-route="sage-2-sentinel">02 The Sentinel</a><a class="ss-sw-link" href="#sage-3-chronicler" data-route="sage-3-chronicler">03 The Chronicler</a><a class="ss-sw-link" href="#sage-4-pathfinder" data-route="sage-4-pathfinder">04 The Pathfinder</a><a class="ss-sw-link" href="#sage-5-challenger" data-route="sage-5-challenger">05 The Challenger</a><a class="ss-sw-link" href="#sage-6-steward" data-route="sage-6-steward">06 The Steward</a><a class="ss-sw-link is-focal" href="#sage-7-thriver" data-route="sage-7-thriver" aria-current="page">07 The Thriver</a></nav>
+    
+        <section class="ss-sec" aria-labelledby="th-kf-h">
+          <h2 id="th-kf-h">Advisor Snapshot: 2027&ndash;2029 Transformation</h2>
+          <p class="tg-badge tg-badge-model">Research perspectives (Model Estimate) — not personalized advice</p>
+          <p class="ss-prose">Thriving in 2027–2029 means pairing human judgment with AI leverage (52% augmentation today), building in high-trust physical and creative pursuits, and focusing research on the real physical bottlenecks—power, grid hardware, memory, and contracted cash flows.</p>
+          <div class="ss-kf-grid"><div class="ss-kf"><p class="ss-kf-val">+89M</p><p class="ss-kf-lbl">WEF net new jobs (217M created vs. 128M lost, to 2032)</p></div><div class="ss-kf"><p class="ss-kf-val">52% vs 45%</p><p class="ss-kf-lbl">Augmentation vs. automation (Anthropic Economic Index)</p></div><div class="ss-kf"><p class="ss-kf-val">576K / mo</p><p class="ss-kf-lbl">Record US new business applications (July 2026)</p></div><div class="ss-kf"><p class="ss-kf-val">Credit Era</p><p class="ss-kf-lbl">GSAM 2027 theme: &#x27;Own the Bottleneck&#x27;</p></div></div>
+        </section>
+
+        <section class="ss-sec" aria-labelledby="th-7c-h">
+          <h2 id="th-7c-h">7C · Investment Themes (Research Perspectives)</h2>
+          <div class="ss-disclaimer-top" role="note">
+            <strong>Disclaimer:</strong> The themes below summarize public institutional research for educational discussion only. They are not personalized financial advice, recommendations, or guaranteed returns. Consult a qualified fiduciary before allocating capital.
+          </div>
+          <div class="ss-themes-grid"><article class="ss-theme-card"><h3>1. Physical grid and power bottlenecks</h3><p class="ss-th-thesis"><strong>Thesis:</strong> GSAM&#x27;s 2027 outlook: &#x27;own the bottleneck and lend to the contract.&#x27; Transformers, switchgear, optical networking, behind-the-meter turbines and fuel cells (Morgan Stanley).</p><p class="ss-th-risk"><strong>Key Risk:</strong> Equipment supply surge or hyperscaler capex pause.</p></article><article class="ss-theme-card"><h3>2. Memory (HBM) and packaging</h3><p class="ss-th-thesis"><strong>Thesis:</strong> 2027 HBM sold out, with blended prices +121% YoY (TrendForce); CoWoS tight through 2028.</p><p class="ss-th-risk"><strong>Key Risk:</strong> Inference-efficiency leap or HBM oversupply.</p></article><article class="ss-theme-card"><h3>3. Contracted cash flows vs. leveraged credit</h3><p class="ss-th-thesis"><strong>Thesis:</strong> Favor cash-rich operators and contracted infrastructure over unhedged neoclouds and gated private-credit funds into October–December 2027, when middle-market private-credit maturities rise to $107B (CNBC / KBRA).</p><p class="ss-th-risk"><strong>Key Risk:</strong> Emergency central-bank liquidity compresses spreads.</p></article><article class="ss-theme-card"><h3>4. Sovereign and vertical enterprise AI</h3><p class="ss-th-thesis"><strong>Thesis:</strong> Enterprise agent software with verified ROI, plus sovereign compute hubs (UAE, Japan, EU, India) (AI Capex Tracker).</p><p class="ss-th-risk"><strong>Key Risk:</strong> EU AI Act compliance friction or open-weight commoditization.</p></article></div>
+          <div class="tg-cards tg-cards-3 ss-mt-md">
+            <article class="tg-card">
+              <h3>Why These Bottlenecks</h3>
+              <p>Across the Sentinel model, the binding constraints move from capital (2027) toward power and permits (2028–2029). Research that follows the bottleneck focuses on scarce physical inputs and contracted revenue rather than speculative capacity.</p>
+            </article>
+            <article class="tg-card">
+              <h3>Alternative Scenarios</h3>
+              <p>A sharp efficiency gain could reduce demand for memory and power; a credit squeeze could reprice leveraged builders; policy fast-tracks could ease equipment scarcity.</p>
+            </article>
+            <article class="tg-card">
+              <h3>What to Watch Monthly</h3>
+              <p>Transformer and turbine lead times; HBM contract prices; private-credit spreads and redemption requests; hyperscaler capex guidance; sovereign AI awards.</p>
+            </article>
+          </div>
+          <div class="ss-callout-gold">
+            <strong>Summary:</strong> Own physical shortages (grid transformers, behind-the-meter power, HBM/packaging, optical networking) and keep dry powder for Q4 &#x27;27 credit dislocations.
+          </div>
+        </section>
+
+        <section class="ss-sec" aria-labelledby="th-7ab-h">
+          <h2 id="th-7ab-h">Jobs, Augmentation &amp; Human Pursuits</h2>
+          <div class="tg-cards tg-cards-2">
+            <article class="tg-card">
+              <h3>7A · Jobs and Unemployment</h3>
+              <p>2027 is an augmentation and capex-hiring year, not mass unemployment. Routine clerical and junior coding work faces freezes, while healthcare (+13.3%, BLS), skilled trades and AI-enabled founders expand. Most measured AI use today is collaborative, and macro forecasts place the larger labor shifts in 2028 and later.</p>
+              <p class="ss-watch"><strong>Watch monthly:</strong> Unemployment and job openings; entry-level hiring in clerical and coding roles; healthcare and trades employment; business applications; augmentation vs. automation shares.</p>
+            </article>
+            <article class="tg-card">
+              <h3>7B · Most Attractive Human Pursuits</h3>
+              <p>The most attractive pursuits pair human judgment, trust and physical skill with AI leverage, and sit where demand is growing faster than supply: AI-orchestrated solo and micro ventures; grid, power and cooling trades; healthcare support and eldercare; high-trust judgment and governance; expertise-leveling skilled work; and human thought, craft and teaching.</p>
+            </article>
+          </div>
+          <figure class="tg-figure ss-mt-md">
+            <img loading="lazy" src="assets/seven-sages/chart-thriver.webp" data-native="2240" alt="The Thriver: Jobs, Augmentation and Human Pursuits" width="2240" height="920">
+            <figcaption>Sources: WEF Future of Jobs Report 2027 (Dec 2, 2026); Anthropic Economic Index (Dec 2026); US BLS projections; TVV Risk Desk (Dec 2026).</figcaption>
+          </figure>
+        </section>
+
+        <section class="ss-sec" aria-labelledby="th-stew-h">
+          <h2 id="th-stew-h">From The Steward · Select Investable Micro-Economies (Research Perspective)</h2>
+          <p class="tg-badge tg-badge-actual">Research perspective only, not investment advice.</p>
+          <div class="tg-card">
+            <ul class="tg-list"><li>ERCOT (Texas): +26.4 GW market additions (2027–2036), #1 in the US; leads US new capacity and pairs well with behind-the-meter gas and solar/storage.</li><li>PJM (N. Virginia / Ohio): +24.6 GW additions; 6.5 GW to 16.3 GW capacity shortfalls give powered sites pricing power.</li><li>MISO / SERC / WECC hubs: together with ERCOT and PJM, 85.4% of US additions.</li><li>Gulf sovereign compute: $33.5B UAE + $6.2B+ Saudi HUMAIN budgets; low-cost power and sovereign capital, limited by US chip export licensing.</li></ul>
+          </div>
+        </section>
+
+        <section class="ss-sec" aria-labelledby="th-bl-h">
+          <h2 id="th-bl-h">Bottom Line: Four Live Signposts for 2027</h2>
+          <div class="ss-callout-navy">
+            <p>Track four live signposts in 2027: (1) Grok 4.8 benchmarks by January 31; (2) Vera Rubin ramp and PJM/ERCOT grid delivery; (3) Q3 enterprise AI ROI vs. Q4 Treasury/private-credit liquidity; and (4) augmentation (52%+) vs. automation in labor data.</p>
+          </div>
+        </section>
+        
+    <div class="ss-pager">
+      <a class="tg-btn ss-btn-outline" href="#sage-6-steward" data-route="sage-6-steward">&larr; 06 The Steward</a>
+      <a class="tg-btn ss-btn-outline" href="#sages-round-table" data-route="sages-round-table">Back to Round Table</a>
+      <a class="tg-btn ss-btn-outline" href="#sage-1-scorekeeper" data-route="sage-1-scorekeeper">01 The Scorekeeper &rarr;</a>
+    </div>
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sages-monthly-updates" data-view="sages-monthly-updates" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Monthly Updates &middot; Current Edition · December 2026</p>
+      <h2 class="tg-h1">Monthly Updates from the Seven Sages</h2>
+      <p class="tg-sub">TVV AI Transformation Guide: 2026 AI Review &amp; 2027–2029 Predictions</p>
+      <p class="ss-band-lead">Each month the Seven Sages re-forecast the 2027–2029 AI, power and liquidity picture. Every edition opens with the 7-page executive core, one page per Sage, with clickable A/B/C depth extensions for the underlying charts, tables and sources.</p>
+    </div>
+  </div>
+
+  <div class="panel-in ss-body">
+    <section class="ss-sec" aria-labelledby="mu-cur-h">
+      <h2 id="mu-cur-h">December 2026 Edition &middot; December 27, 2026</h2>
+      <div class="ss-ed-grid">
+        <div class="ss-ed-cover">
+          <img loading="lazy" class="tg-cover" src="assets/seven-sages/guide-cover.webp" alt="Cover of the TVV AI Transformation Guide, December 27, 2026 Edition" width="935" height="1210">
+          <p class="ss-cover-cap">Section Zero &middot; December 27, 2026 Edition</p>
+        </div>
+        <div class="ss-ed-info">
+          <p class="tg-badge tg-badge-actual">Current Edition &middot; December 27, 2026</p>
+          <h3>TVV AI Transformation Guide: 2026 AI Review &amp; 2027–2029 Predictions</h3>
+          <p class="ss-prose">Section Zero opens with the Flagship Warnings: two acute collision windows, October–December 2027 and June–December 2029 (Model Estimate), and a thin liquidity cushion. Seven core pages follow, one per Sage, with clickable A/B/C extensions.</p>
+          <div class="ss-sub-only-grid">
+            <div class="ss-sub-only-box">
+              <p class="tg-badge tg-badge-model">Subscriber Edition</p>
+              <h4>TVV AI Transformation Guide</h4>
+              <p>Section Zero, seven core pages and clickable A/B/C extensions. Full edition delivered to subscribers.</p>
+            </div>
+            <div class="ss-sub-only-box">
+              <p class="tg-badge tg-badge-model">Planned for Seven Sages Pro</p>
+              <h4>TVV 2027&ndash;2029 Four-Pillar Demand Supply Model</h4>
+              <p>Companion live multi-instrument Excel workbook with 58-column graphing export. Subscriber feature.</p>
+            </div>
+          </div>
+          <div class="tg-cta-inline">
+            <a class="tg-btn tg-btn-primary" href="#sages-subscribers" data-route="sages-subscribers">Subscribe for Full Edition &amp; Model</a>
+            <a class="tg-btn tg-btn-gold" href="#sages-round-table" data-route="sages-round-table">Explore the Round Table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ss-sec" aria-labelledby="mu-fw-h">
+      <h2 id="mu-fw-h">Flagship Warnings &middot; December 2026 Edition</h2>
+      <div class="tg-cards tg-cards-3"><article class="tg-card tg-card-warn"><p class="tg-badge tg-badge-model">TVV Model Estimate</p><h3>Two Acute Collision Windows</h3><p>The Four-Pillar Demand vs. Supply model flags October–December 2027 (Base peak 1.277x; $1T+ post-debt-ceiling T-bill surge + $107B private-credit wall) and June–December 2029 (Base peak 1.263x; PJM 16,313 MW power deficit colliding with corporate and 18x neocloud debt rolls). (Model Estimate)</p></article><article class="tg-card "><p class="tg-badge tg-badge-actual">Verified Actual &middot; Dec 24, 2026</p><h3>Thin Liquidity Cushion</h3><p>With Fed ON RRP depleted to $0.85B (December 24, 2026) and eroded trust in crypto/money-substitutes removing a once-hoped parallel shock absorber, traditional Sovereign and Fed channels carry the entire squeeze.</p></article><article class="tg-card "><p class="tg-badge tg-badge-model">Model Discipline</p><h3>Conditional Monthly Re-Prediction</h3><p>All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p></article></div>
+    </section>
+
+    <section class="ss-sec" aria-labelledby="mu-vid-h">
+      <h2 id="mu-vid-h">Promotional Videos &amp; Narrated Explainer</h2>
+      <div class="ss-media-grid">
+        <article class="ss-vid-card">
+          <p class="tg-badge tg-badge-actual">Vertical 9&times;16 &middot; 30s</p>
+          <h3>Service Promo</h3>
+          <p>Promo for the monthly Seven Sages service.</p>
+          <div class="ss-v916-wrap">
+            <video controls playsinline preload="none" width="1080" height="1920">
+              <source src="assets/seven-sages/service-promo-9x16.mp4" type="video/mp4">
+            </video>
+          </div>
+          <button type="button" class="tg-btn ss-btn-outline ss-mt-sm" data-open-promo="service">Watch Full Screen</button>
+        </article>
+        <article class="ss-vid-card">
+          <p class="tg-badge tg-badge-actual">Vertical 9&times;16 &middot; 30s</p>
+          <h3>7-Pager Promo</h3>
+          <p>Promo for the flagship 7-page guide.</p>
+          <div class="ss-v916-wrap">
+            <video controls playsinline preload="none" width="1080" height="1920">
+              <source src="assets/seven-sages/seven-pager-promo-9x16.mp4" type="video/mp4">
+            </video>
+          </div>
+          <button type="button" class="tg-btn ss-btn-outline ss-mt-sm" data-open-promo="7pager">Watch Full Screen</button>
+        </article>
+        <article class="ss-vid-card ss-vid-explainer">
+          <p class="tg-badge tg-badge-model">16&times;9 &middot; About 5 Minutes (5 min 13 s)</p>
+          <h3>Seven Sages Explainer</h3>
+          <p>Narrated walk-through of the December 2026 edition, the two 2027&ndash;2029 collision windows, and the 7-page executive spine.</p>
+          <div class="tg-explainer-thumb">
+            <img loading="lazy" src="assets/seven-sages/explainer-poster.webp" alt="Poster thumbnail for the Seven Sages Explainer narrated walk-through" width="1280" height="720">
+            <span class="tg-thumb-pill">Narrated 16:9 Walk-Through</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="ss-sec" aria-labelledby="mu-ch-h">
+      <h2 id="mu-ch-h">December 2026 Guide Charts</h2>
+      <p class="ss-prose">Representative charts from the December 27, 2026 edition. Verified actuals and conditional TVV Model Estimates are labeled separately.</p>
+
+      <figure class="tg-figure">
+        <img loading="lazy" src="assets/seven-sages/chart-sentinel-main.webp" data-native="2760" alt="The Sentinel: 2027-2029 Four-Pillar Composite Stress, Two Major Collision Windows" width="2760" height="1290">
+        <figcaption><strong>The Sentinel:</strong> 2027&ndash;2029 Four-Pillar Composite Stress, Two Major Collision Windows (TVV Model Estimate, N=25,000, with P10&ndash;P90 range).</figcaption>
+      </figure>
+
+      <figure class="tg-figure ss-mt-md">
+        <img loading="lazy" src="assets/seven-sages/chart-scorekeeper.webp" data-native="2580" alt="The Scorekeeper: End-2027 Projected AI Revenue Run-Rate vs. End-2026 Actuals (TVV Est.)" width="2580" height="1320">
+        <figcaption><strong>The Scorekeeper:</strong> End-2027 Projected AI Revenue Run-Rate vs. End-2026 Actuals (End-2027 base and bear&ndash;bull ranges are conditional TVV Model Estimates, re-predicted monthly).</figcaption>
+      </figure>
+
+      <figure class="tg-figure ss-mt-md">
+        <img loading="lazy" src="assets/seven-sages/chart-thriver.webp" data-native="2240" alt="The Thriver: Jobs, Augmentation and Human Pursuits" width="2240" height="920">
+        <figcaption><strong>The Thriver:</strong> Jobs, Augmentation and Human Pursuits (WEF Future of Jobs Report 2027; Anthropic Economic Index Dec 2026; US BLS).</figcaption>
+      </figure>
+
+      <h3 class="ss-subh">The Sentinel: Single-Year Focus Charts (2026&ndash;2029)</h3>
+      <div class="ss-chart-grid-2">
+        <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-1.webp" data-native="2760" alt="The Sentinel: 2026 Single-Year Focus" width="2760" height="1425"><figcaption>The Sentinel: 2026 Single-Year Focus (Verified Actuals)</figcaption></figure>
+        <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-2.webp" data-native="2760" alt="The Sentinel: 2027 Single-Year Focus" width="2760" height="1425"><figcaption>The Sentinel: 2027 Single-Year Focus (TVV Model Estimate)</figcaption></figure>
+        <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-3.webp" data-native="2760" alt="The Sentinel: 2028 Single-Year Focus" width="2760" height="1425"><figcaption>The Sentinel: 2028 Single-Year Focus (TVV Model Estimate)</figcaption></figure>
+        <figure class="tg-figure"><img loading="lazy" src="assets/seven-sages/chart-sentinel-4.webp" data-native="2760" alt="The Sentinel: 2029 Single-Year Focus" width="2760" height="1425"><figcaption>The Sentinel: 2029 Single-Year Focus (TVV Model Estimate)</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="ss-sec" aria-labelledby="mu-arch-h">
+      <h2 id="mu-arch-h">Edition Archive &amp; Next Edition</h2>
+      <div class="tg-cards tg-cards-2">
+        <article class="tg-card">
+          <h3>Edition Archive</h3>
+          <p>Earlier editions will appear here as they are published.</p>
+        </article>
+        <article class="tg-card">
+          <h3>Next Edition</h3>
+          <p>The next monthly edition will be posted here.</p>
+        </article>
+      </div>
+    </section>
+
+    <p class="tg-disclaimer"><strong>Model Discipline:</strong> All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sages-subscribers" data-view="sages-subscribers" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Subscribers &middot; TVV Seven Sages</p>
+      <h2 class="tg-h1">Subscribe to the Monthly TVV AI Transformation Guide</h2>
+      <p class="tg-sub">Monthly re-forecasted AI, power and liquidity intelligence from the Seven Sages, powered by 258 AI Agents.</p>
+    </div>
+  </div>
+
+  <div class="panel-in ss-body">
+    <section class="ss-sec" aria-labelledby="sub-ed-h">
+      <h2 id="sub-ed-h">Planned Membership Editions</h2>
+      <div class="tg-cards tg-cards-3"><article class="tg-card"><h3>Reader</h3><div class="ss-tier-price"><p class="ss-tier-price-main">$1,450/year or $149/month</p><p class="ss-tier-price-alt">$1,200/year founding rate for the first 100 annual members</p></div><ul class="tg-list"><li>Monthly 7-page core edition + clickable A/B/C extensions</li><li>Monthly End-2027 AI Player Rankings refresh</li><li>Narrated Sage page walk-throughs and full archive</li></ul></article><article class="tg-card tg-card-featured"><h3>Seven Sages Pro</h3><div class="ss-tier-price"><p class="ss-tier-price-main">$2,950/year or $5,300 for 2 years</p></div><ul class="tg-list"><li>Everything in Reader</li><li>Monthly live Multi-Instrument Excel Model + 58-column Graphing Export</li><li>Updated Monte Carlo P10–P90 bands and Sudden-Gap toggle</li><li>Monthly live &#x27;Sages Council&#x27; briefing, Q&amp;A replay and flash alerts</li></ul></article><article class="tg-card"><h3>Institutional &amp; Family Office</h3><div class="ss-tier-price"><p class="ss-tier-price-main">$7,500/year for 5 seats</p><p class="ss-tier-price-alt">$1,200 per extra seat</p><p class="ss-tier-price-alt">Custom quote for 10+</p></div><ul class="tg-list"><li>Everything in Pro for your investment or strategy team</li><li>Early access to every monthly edition</li><li>Quarterly bespoke shock run</li></ul></article></div>
+    </section>
+
+    <div class="tg-sub-grid">
+      <section class="tg-sub-form-card" aria-labelledby="sub-form-h">
+        <h2 id="sub-form-h">Request Subscription Information (Preview Form)</h2>
+        <p class="tg-preview-banner"><strong>Preview Mode:</strong> This form is a non-functional design preview. No payment is requested, and no data is collected, transmitted, or stored.</p>
+        <form id="ss-subscribe-form" novalidate>
+          <div class="tg-field">
+            <label for="ss-name">Full Name</label>
+            <input id="ss-name" name="name" type="text" placeholder="Jane Doe" autocomplete="off">
+          </div>
+          <div class="tg-field">
+            <label for="ss-email">Email Address</label>
+            <input id="ss-email" name="email" type="email" placeholder="name@company.com" autocomplete="off">
+          </div>
+          <div class="tg-field">
+            <label for="ss-org">Organization / Role (Optional)</label>
+            <input id="ss-org" name="org" type="text" placeholder="Venture, Family Office, Executive, or Individual" autocomplete="off">
+          </div>
+          <fieldset class="tg-field tg-fieldset">
+            <legend>Edition of Interest</legend>
+            <label class="tg-radio"><input type="radio" name="tier" value="Reader" checked> <span><strong>Reader</strong> &mdash; Monthly 7-page core, clickable A/B/C extensions, rankings refresh &amp; archive</span></label>
+            <label class="tg-radio"><input type="radio" name="tier" value="Seven Sages Pro"> <span><strong>Seven Sages Pro</strong> &mdash; Adds live monthly Excel model, 58-column Graphing Export, Monte Carlo updates &amp; live briefing</span></label>
+            <label class="tg-radio"><input type="radio" name="tier" value="Institutional &amp; Family Office"> <span><strong>Institutional &amp; Family Office</strong> &mdash; Team access, early access to every monthly edition &amp; quarterly bespoke shock run</span></label>
+          </fieldset>
+          <div class="tg-field">
+            <label for="ss-notes">Questions or Notes (Optional)</label>
+            <textarea id="ss-notes" name="notes" rows="3" placeholder="Optional topics of interest (no data is sent in this preview)"></textarea>
+          </div>
+          <button type="submit" class="tg-btn tg-btn-primary tg-btn-lg">Submit Inquiry (Preview Only)</button>
+          <p class="tg-form-result" id="ss-form-result" role="status" aria-live="polite" hidden></p>
+        </form>
+      </section>
+
+      <aside class="tg-sub-aside" aria-label="Subscriber transmission and communication">
+        <h3>What Every Monthly Edition Delivers</h3>
+        <ul class="tg-list"><li>7 crisp core pages: one specialist Sage per page, readable in ten minutes.</li><li>Clickable A/B/C depth extensions: underlying charts, single-year focus tables, formulas and verified primary sources.</li><li>Monthly re-prediction: updated End-2027 AI player rankings and 36-month Four-Pillar stress curves.</li><li>Clear labeling: verified actuals and conditional TVV Model Estimates are kept distinct on every page.</li></ul>
+        <h3 class="ss-mt-md">Staying in Touch with Subscribers</h3>
+        <ul class="tg-list"><li>Each monthly edition is posted in Monthly Updates, with the newest edition first.</li><li>Subscribers can follow how each Sage&#x27;s forecast changes from month to month, including the End-2027 player rankings that are re-predicted every month.</li></ul>
+        <div class="tg-aside-box">
+          <h4>Direct Contact</h4>
+          <p>For inquiries while the live subscription portal is in preparation, write to <a href="mailto:techvest@att.net">techvest@att.net</a>.</p>
+        </div>
+        <p class="tg-disclaimer"><strong>Analytical Research Notice:</strong> Independent analytical forecasting and scenario research for informational purposes only—not personalized investment, tax, or legal advice. No investment returns are promised or implied.</p>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sages-merch" data-view="sages-merch" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">Merch &middot; Coming Soon</p>
+      <h2 class="tg-h1">Seven Sages &amp; TVV Merch</h2>
+      <p class="tg-sub">Branded keepsakes inspired by the TVV Arrow and the Seven Sages are in the concept stage. Nothing is on sale yet.</p>
+    </div>
+  </div>
+
+  <div class="panel-in ss-body">
+    <section class="ss-sec" aria-labelledby="merch-h">
+      <h2 id="merch-h">Concept Showcase <span class="ss-status-pill">Coming Soon</span></h2>
+      <div class="tg-cards tg-cards-3"><article class="tg-card ss-merch-card"><div class="ss-merch-visual ss-merch-art-wide"><img loading="lazy" src="assets/seven-sages/round-table-1600.webp" srcset="assets/seven-sages/round-table-1600.webp 1600w, assets/seven-sages/round-table-2400.webp 2400w, assets/seven-sages/round-table-3840.webp 3840w" sizes="(max-width: 1100px) 95vw, 76vw" alt="Seven Sages Round Table artwork"></div><p class="tg-badge tg-badge-model">Concept</p><h3>Seven Sages figurines</h3><p>Collectible figures of the Seven Sages from the Round Table.</p></article><article class="tg-card ss-merch-card"><div class="ss-merch-visual ss-merch-art-icon"><img loading="lazy" src="assets/img/techvest-arrow-tile.svg" alt="TechVest Arrow emblem"></div><p class="tg-badge tg-badge-model">Concept</p><h3>TVV Arrow merch capsule</h3><p>Arrow-mark apparel, mugs and notebooks.</p></article><article class="tg-card ss-merch-card"><div class="ss-merch-visual ss-merch-art-icon"><img loading="lazy" src="assets/img/eagle/seven-sages-eagle.webp" alt="TVV Seven Sages Eagle emblem"></div><p class="tg-badge tg-badge-model">Concept</p><h3>Numbered TechVest Arrow desk sculpture</h3><p>A limited, numbered desk sculpture with certificate.</p></article></div>
+      <div class="ss-callout-navy ss-mt-md">
+        <p><strong>Coming Soon:</strong> Check back for announcements. Nothing is on sale yet; no checkout or pricing is active.</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="tvv-view" id="view-sages-products" data-view="sages-products" hidden>
+  <div class="tg-band">
+    <div class="tg-band-in">
+      <p class="tg-eyebrow">TVV Products &middot; TVV Seven Sages</p>
+      <h2 class="tg-h1">TVV Digital Products</h2>
+      <p class="tg-sub">The TVV AI Transformation Guide is TVV&#x27;s monthly forecasting publication from the Seven Sages for the 2026–2029 AI transition.</p>
+    </div>
+  </div>
+
+  <div class="panel-in ss-body">
+    <section class="ss-sec" aria-labelledby="prod-h">
+      <h2 id="prod-h">Publications &amp; Analytical Tools</h2>
+      <div class="tg-cards tg-cards-3"><article class="tg-card"><p class="tg-badge tg-badge-actual">December 2026 Edition</p><h3>TVV AI Transformation Guide</h3><p class="ss-prod-sub">from the Seven Sages</p><p>Seven crisp pages, one per Sage, with clickable A/B/C depth extensions, revised monthly.</p><p class="ss-mt-sm"><a class="tg-btn tg-btn-primary" href="#sages-monthly-updates" data-route="sages-monthly-updates">Open Monthly Updates &rarr;</a></p></article><article class="tg-card"><p class="tg-badge tg-badge-actual">Preview</p><h3>Seven Sages Explainer</h3><p>A narrated walk-through of about five minutes.</p><p class="ss-mt-sm"><a class="tg-btn ss-btn-outline" href="#sages-monthly-updates" data-route="sages-monthly-updates">View Explainer Preview</a></p></article><article class="tg-card"><p class="tg-badge tg-badge-actual">Planned for Seven Sages Pro subscribers</p><h3>Multi-Instrument Excel Model and Graphing Export</h3><p>A live monthly model with a 58-column graphing export for your own analysis.</p><p class="ss-mt-sm"><a class="tg-btn tg-btn-gold" href="#sages-subscribers" data-route="sages-subscribers">Explore Planned Pro Edition</a></p></article></div>
+      <p class="tg-disclaimer"><strong>Research Notice:</strong> Independent analytical forecasting and scenario research for informational purposes only—not personalized investment, tax, or legal advice. No investment returns are promised or implied.</p>
+    </section>
+  </div>
+</div>
+
 </main>
+
+
+</main>
+
+<footer class="ss-footer" id="ss-footer" hidden>
+  <div class="ss-footer-in">
+    <div class="ss-footer-links">
+      <a href="#sages-round-table" data-route="sages-round-table">Round Table</a>
+      <a href="#sages-monthly-updates" data-route="sages-monthly-updates">Monthly Updates</a>
+      <a href="#sages-subscribers" data-route="sages-subscribers">Subscribers</a>
+      <a href="#sages-merch" data-route="sages-merch">Merch</a>
+      <a href="#sages-products" data-route="sages-products">TVV Products</a>
+      <a href="#start" data-route="start">&larr; TechVestVentures Start Page</a>
+    </div>
+    <p class="ss-footer-line">TechVestVentures (TVV) is an independent research initiative powered by 258 AI Agents.</p>
+    <p class="ss-footer-disc">All probabilities and End-2027 projections are conditional on our model and assumed spreads (designed for monthly re-prediction), never guarantees or personalized investment advice.</p>
+  </div>
+</footer>
+
 <footer class="foot">
 <!-- v3: banner band hidden for now (Michael, 30 Oct 2026); may come back. <div class="foot-banner"><img src="assets/img/art/footer-banner-2560.webp" alt="" width="2560" height="640"></div> -->
 <div class="foot-bar">
@@ -71,5 +827,26 @@
 </div>
 <script src="assets/js/site.js"></script>
 <script src="assets/js/welcome.js"></script>
+<!-- ==================== PROMO VIDEO OVERLAY ==================== -->
+<div class="promo-overlay" id="promo-overlay" role="dialog" aria-modal="true" aria-labelledby="promo-title" hidden>
+<div class="promo-backdrop" data-close-promo></div>
+<div class="promo-dialog">
+<div class="promo-bar">
+<p class="promo-title" id="promo-title">TVV AI Transformation Guide &middot; Service Promo</p>
+<div class="promo-actions">
+<button type="button" class="promo-skip" id="promo-skip">Skip to Seven Sages &rarr;</button>
+<button type="button" class="promo-close" id="promo-close" aria-label="Close video">&times;</button>
+</div>
+</div>
+<div class="promo-stage">
+<video id="promo-video" playsinline controls preload="none" width="1080" height="1920">
+<source type="video/mp4">
+</video>
+<button type="button" class="promo-unmute" id="promo-unmute" hidden>&#128266; Click to Unmute Sound</button>
+</div>
+<p class="promo-foot" id="promo-foot">When this video ends, you will be taken to the Seven Sages Round Table. Press Escape to close.</p>
+</div>
+</div>
+<script src="assets/js/seven-sages.js"></script>
 </body>
 </html>
