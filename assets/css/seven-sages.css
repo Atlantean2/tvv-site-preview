@@ -363,8 +363,27 @@
 .sages-tile .digest-art{
   background:radial-gradient(ellipse at 50% 24%, #102448 0%, #061124 66%, #02060f 100%) !important;
 }
-.sages-tile .dg-title{ color:var(--ss-gold) !important; font-size:7.6cqw !important; }
-.sages-tile .dg-sub{ color:#f2e6c9 !important; }
+.sages-tile .dg-in > *{ flex-shrink:0; }
+.sages-tile .dg-kicker{ white-space:nowrap; }
+.sages-tile .dg-title{
+  display:block; flex:none; width:max-content; max-width:none;
+  color:var(--ss-gold) !important;
+  background:none !important; -webkit-background-clip:border-box; background-clip:border-box;
+  font-size:7.3cqw !important; line-height:1.2;
+  white-space:nowrap !important; text-wrap:nowrap !important;
+  overflow:visible; text-overflow:clip;
+}
+.sages-tile .dg-title .dg-guide{
+  font-weight:700;
+  background:linear-gradient(180deg, #fff1b8 0%, #f2c94c 38%, #b8860b 62%, #f7dc7a 100%);
+  -webkit-background-clip:text; background-clip:text;
+  color:var(--ss-gold); -webkit-text-fill-color:transparent;
+}
+.sages-tile .dg-title .dg-accent{
+  font-weight:700;
+  color:#FFE98F; -webkit-text-fill-color:#FFE98F;
+}
+.sages-tile .dg-sub{ color:#f2e6c9 !important; white-space:nowrap; }
 
 /* Tile placement: 15 tiles total.
    Each tile is a self-contained <li> block so positions can be reordered freely.

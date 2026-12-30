@@ -243,6 +243,29 @@
     });
   }
 
+  /* Keep the position 5 tile title on one line inside its gold frame, including with fallback fonts. */
+  var sagesTitle = document.querySelector('.sages-tile .dg-title');
+  if (sagesTitle) {
+    var sagesArt = sagesTitle.closest('.digest-art');
+    var fitSagesTitle = function() {
+      var available = sagesArt.clientWidth * 0.84;
+      if (!available) return;
+      sagesTitle.style.removeProperty('font-size');
+      var size = parseFloat(getComputedStyle(sagesTitle).fontSize);
+      var range = document.createRange();
+      range.selectNodeContents(sagesTitle);
+      var measured = Math.max(sagesTitle.getBoundingClientRect().width, range.getBoundingClientRect().width);
+      if (measured > available && size > 0) {
+        sagesTitle.style.setProperty('font-size', (Math.floor(size * available / measured * 100) / 100) + 'px', 'important');
+      }
+    };
+    fitSagesTitle();
+    if (window.ResizeObserver) new ResizeObserver(fitSagesTitle).observe(sagesArt);
+    window.addEventListener('resize', fitSagesTitle);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitSagesTitle);
+    window.addEventListener('hashchange', fitSagesTitle);
+  }
+
   window.addEventListener('hashchange', routeFromHash);
   routeFromHash();
 })();
