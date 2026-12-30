@@ -1,4 +1,4 @@
-/* TechVestVentures: Flying eagle banner, promo modal, and Seven Sages / AI Transformation Guide views */
+/* TechVestVentures: Flying eagle banner, promo modal, and Seven Sages / AI Thrival Guide views */
 (function(){
   var ROUTES = {
     '': 'view-start',
@@ -53,8 +53,8 @@
   };
 
   var PROMOS = {
-    'service': { src: 'assets/seven-sages/service-promo-9x16.mp4', title: 'TVV AI Transformation Guide · Service Promo' },
-    '7pager':  { src: 'assets/seven-sages/seven-pager-promo-9x16.mp4', title: 'TVV AI Transformation Guide · 7-Pager Promo' }
+    'service': { src: 'assets/seven-sages/service-promo-9x16.mp4', title: 'TVV AI Thrival Guide · Service Promo' },
+    '7pager':  { src: 'assets/seven-sages/seven-pager-promo-9x16.mp4', title: 'TVV AI Thrival Guide · 7-Pager Promo' }
   };
 
   var currentRoute = 'start';
