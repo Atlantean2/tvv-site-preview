@@ -383,7 +383,7 @@
   font-weight:700;
   color:#FFE98F; -webkit-text-fill-color:#FFE98F;
 }
-.sages-tile .dg-sub{ color:#f2e6c9 !important; white-space:nowrap; }
+.sages-tile .dg-sub{ color:#f2e6c9 !important; white-space:nowrap; font-size:6.1cqw; margin-top:.4cqw; }
 
 /* Tile placement: 15 tiles total.
    Each tile is a self-contained <li> block so positions can be reordered freely.
