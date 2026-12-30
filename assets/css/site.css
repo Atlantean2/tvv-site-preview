@@ -323,3 +323,7 @@ html:not(.tvv-digest-live) .digest-live-only{display:none}
   .rc-split{grid-template-columns:1fr}
   .rc-split figure{max-width:28rem; margin:.2rem 0 0}
 }
+/* Lumina Mentis: coming-soon tile, not a link. Position follows its DOM order. */
+.tile.lumina-mentis-tile, .tile.lumina-mentis-tile:hover, .tile.lumina-mentis-tile:active, .tile.lumina-mentis-tile:focus{cursor:default; transform:none; box-shadow:4px 4px 6px rgba(0,0,0,.45); transition:none}
+.lumina-mentis-tile *{cursor:default}
+.lumina-mentis-tile .tile-img{background:#05070c}
